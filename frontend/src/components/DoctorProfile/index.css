@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Roboto&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.6;
+  font-family: 'Roboto', sans-serif;
+  background-color: #e1f2fd;
+  min-height: 100vh;
+}
+.doctor-profile-container{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+.doctor-profile{
+      padding: 30px;
+      display: flex;
+      gap:50px;
+}
+.doctor-profile-image {
+  height: 400px;
+  width: 400px;
+  border-radius: 100px;
+  display: block;
+}
+@media  screen and (max-width:768px) {
+    .doctor-profile{
+        flex-direction: column;
+        align-items: center;  
+        justify-content: center;   
+    }
+    .doctor-profile-image {
+        height: 300px;
+        width: 300px;
+        border-radius: 50px;
+        display: block;
+    }
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 40px;
+  width: 100%;
+}
+.button {
+  background: #ffdd00;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background: rgb(145, 210, 145);
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-form input,
+.booking-form select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.modal-actions button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.modal-actions .cancel-btn {
+  background-color: #ccc;
+}
+
+.modal-actions button[type="submit"] {
+  background-color: #28a745;
+  color: white;
+}
