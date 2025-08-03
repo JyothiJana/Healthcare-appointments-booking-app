@@ -52,9 +52,7 @@ If I had more time, I would:
 
 Watch the full walkthrough of the **Healthcare Appointments Booking App** here:
 
-👉 [Click to Watch on Loom](https://www.loom.com/share/dc94f727a5aa4b539e44bb2510114cf9?sid=e75bc260-8446-444f-836e-af6ccdb9a2da)
-
-![Watch on Loom](https://cdn.loom.com/sessions/thumbnails/dc94f727a5aa4b539e44bb2510114cf9-with-play.gif)
+👉 [Click to Watch Demo on Google Drive](https://drive.google.com/file/d/1LKCPh3iQgGhtsuKXb2c9vYCg8bfLqKOe/view?usp=sharing)
 
 
 ---
